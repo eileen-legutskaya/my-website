@@ -1,0 +1,112 @@
+/* style-promotions.css */
+
+/* ============================
+   Загальні налаштування
+============================ */
+body {
+  font-family: 'Arial', sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  background-color: #fdf6f0;
+  color: #333;
+}
+
+h1, h2 {
+  font-family: 'Georgia', serif;
+  color: #4b2e2e;
+  text-align: center;
+  margin-top: 20px;
+}
+
+p, li {
+  max-width: 800px;
+  margin: 10px auto;
+  padding: 0 20px;
+  font-size: 16px;
+}
+
+/* ============================
+   Меню навігації
+============================ */
+nav {
+  text-align: center;
+  background-color: #6f4e37;
+  padding: 10px 0;
+  margin-bottom: 20px;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  margin: 0 10px;
+  padding: 5px 10px;
+  transition: background 0.3s, color 0.3s;
+}
+
+nav a:hover {
+  background-color: #d9b382;
+  color: #4b2e2e;
+  border-radius: 5px;
+}
+
+/* ============================
+   Списки акцій
+============================ */
+ul {
+  list-style-type: none;
+  padding: 0;
+  max-width: 700px;
+  margin: 0 auto 20px auto;
+}
+
+li {
+  background-color: #f5e6da;
+  margin: 5px 0;
+  padding: 10px 15px;
+  border-radius: 5px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  font-size: 16px;
+}
+
+/* ============================
+   Зображення
+============================ */
+.promo-image {
+  display: block;
+  max-width: 300px;
+  margin: 20px auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* ============================
+   Футер
+============================ */
+footer {
+  background-color: #6f4e37;
+  color: #fff;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 30px;
+  font-size: 14px;
+}
+
+/* ============================
+   Адаптивність (мобільні)
+============================ */
+@media (max-width: 600px) {
+  nav a {
+    display: block;
+    margin: 5px 0;
+  }
+
+  .promo-image {
+    max-width: 90%;
+  }
+
+  li {
+    font-size: 14px;
+  }
+}

@@ -1,0 +1,128 @@
+/* style-about.css */
+
+/* ============================
+   Загальні налаштування
+============================ */
+body {
+  font-family: 'Arial', sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  background-color: #fdf6f0;
+  color: #333;
+}
+
+h1, h2 {
+  font-family: 'Georgia', serif;
+  color: #4b2e2e;
+  text-align: center;
+  margin-top: 20px;
+}
+
+p {
+  max-width: 800px;
+  margin: 10px auto;
+  padding: 0 20px;
+  font-size: 16px;
+}
+
+/* ============================
+   Меню навігації
+============================ */
+nav {
+  text-align: center;
+  background-color: #6f4e37;
+  padding: 10px 0;
+  margin-bottom: 20px;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  margin: 0 10px;
+  padding: 5px 10px;
+  transition: background 0.3s, color 0.3s;
+}
+
+nav a:hover {
+  background-color: #d9b382;
+  color: #4b2e2e;
+  border-radius: 5px;
+}
+
+/* ============================
+   Зображення
+============================ */
+.about-image {
+  display: block;
+  max-width: 400px;
+  margin: 20px auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* ============================
+   Футер
+============================ */
+footer {
+  background-color: #6f4e37;
+  color: #fff;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 30px;
+  font-size: 14px;
+}
+
+/* ============================
+   Адаптивність (мобільні)
+============================ */
+@media (max-width: 600px) {
+  nav a {
+    display: block;
+    margin: 5px 0;
+  }
+
+  .about-image {
+    max-width: 90%;
+  }
+
+  p {
+    font-size: 14px;
+  }
+}
+/* ============================
+   Анімація (керування з JS)
+============================ */
+#coffee {
+  position: relative; /* дозволяє JS рухати елемент */
+  display: block;
+  margin: 20px auto;
+  transition: transform 0.1s linear; /* плавний рух */
+}
+
+/* ============================
+   Кнопки керування
+============================ */
+.buttons {
+  text-align: center;
+  margin: 15px 0;
+}
+
+.buttons button {
+  background-color: #6f4e37;
+  color: #fff;
+  border: none;
+  padding: 10px 16px;
+  margin: 5px;
+  font-size: 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s; /* ефект при наведенні */
+}
+
+.buttons button:hover {
+  background-color: #d9b382;
+  color: #4b2e2e;
+  transform: scale(1.05); /* трохи збільшується кнопка */
+}
